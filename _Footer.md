@@ -1,0 +1,1 @@
+This is the wiki for our project Games with Python.
